@@ -430,7 +430,7 @@ J.setScene=function(sc){
   else target=resolve(spec);
   cur=target; litT=target.lit; dimT=target.dim; sectT=target.sect?1:0;
   const first=!base;
-  if(first){ if(target.intro&&!reduced()){ base={x:target.x-6,z:target.z+2,D:75,pit:26,az:-28,u:null}; flight=null; startFlight(target,true); } else { base=target; lit=litT; dim=dimT; } tourArrive=performance.now(); fadeUntil=performance.now()+800; return; }
+  if(first){ if(target.intro&&!reduced()){ base={x:target.x-6,z:target.z+2,D:75,pit:26,az:-28,u:null}; flight=null; if(window.__introHold) J._introTarget=target; else startFlight(target,true); } else { base=target; lit=litT; dim=dimT; } tourArrive=performance.now(); fadeUntil=performance.now()+800; return; }
   if(reduced()){ // gentle fade instead of a flight
     canvasEl.style.transition='opacity .3s ease'; canvasEl.style.opacity='0'; clearTimeout(snapTimer);
     snapTimer=setTimeout(()=>{ base=target; flight=null; lit=litT; dim=dimT; sectV=sectT; tourArrive=performance.now(); fadeUntil=performance.now()+900; canvasEl.style.transition='opacity .5s ease'; canvasEl.style.opacity='1'; },320);
@@ -439,6 +439,8 @@ J.setScene=function(sc){
   startFlight(target); tourArrive=performance.now(); fadeUntil=performance.now()+600;
 };
 J.pointer=function(x,y){ mx=x; my=y; };
+/* the opening trailer ends: fly in from far out now (2026-12-18) */
+J.introAgain=function(){ const tg=J._introTarget; J._introTarget=null; if(!tg||reduced()) return; base={x:tg.x-6,z:tg.z+2,D:75,pit:26,az:-28,u:null}; flight=null; startFlight(tg,true); };
 /* ---------- fly-in before a screen: which place a screen opens on, and a moment for the whole thread ---------- */
 const PL={ // [place when the screen opens, place when it ends]; screens not listed have no place of their own
  's-open':['ur','ur'],'s-book1':['ur','ur'],'s-stop1':['haran','hebron'],'s-book2':['hebron','hebron'],'s-stop2':['jericho','jerusalem'],'s-book3':['jerusalem','jerusalem'],

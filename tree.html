@@ -2483,5 +2483,23 @@ else views.story.show();
     if(k==='f12'||(m&&['s','u','p'].indexOf(k)>=0)||(m&&(e.shiftKey||e.altKey)&&['i','j','c'].indexOf(k)>=0)){ e.preventDefault(); e.stopPropagation(); }
   },true);
   try{ console.log('%cThe Genealogy & Birth of Christ. Copyright 2026 Don Ha. All rights reserved.','font:600 14px serif;color:#8c1f2e'); }catch(e){}
-})();</script></body>
+})();
+/* 2026-12-18 Don: open full screen right away, and hide the top buttons until the mouse is in the top right corner */
+(function(){
+  const R=document.documentElement; R.classList.add('hudhide');
+  const hud=document.querySelector('.hud'); let t=0;
+  addEventListener('mousemove',e=>{
+    const r=hud?hud.getBoundingClientRect():{left:innerWidth*.6,bottom:innerHeight*.12};
+    const near=e.clientX>=Math.min(r.left-60,innerWidth*.6)&&e.clientY<=Math.max(r.bottom+50,innerHeight*.15);
+    if(near){ clearTimeout(t); R.classList.add('hudon'); }
+    else if(R.classList.contains('hudon')){ clearTimeout(t); t=setTimeout(()=>R.classList.remove('hudon'),400); }
+  },{passive:true});
+  document.addEventListener('mouseleave',()=>R.classList.remove('hudon'));
+  if(!document.fullscreenEnabled||window.top!==window.self) return; /* not inside the editor or the tree frame */
+  const go=()=>{ if(document.fullscreenElement) return; try{ const p=R.requestFullscreen(); if(p&&p.catch) p.catch(()=>{}); }catch(e){} };
+  go(); /* most browsers wait for the first click or key, so it also fires on that */
+  const once=()=>{ go(); removeEventListener('pointerdown',once,true); removeEventListener('keydown',once,true); };
+  addEventListener('pointerdown',once,true); addEventListener('keydown',once,true);
+})();
+</script></body>
 </html>
