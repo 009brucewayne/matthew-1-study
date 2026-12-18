@@ -1,0 +1,7 @@
+Data added for the night terrain and modern borders (downloaded 2026-12-16, cropped to the map area, baked into mapdata.js).
+
+1. Elevation and sea depth: Terrain Tiles, "terrarium" format, zoom 7, from https://s3.amazonaws.com/elevation-tiles-prod/terrarium/ (Mapzen terrain tiles hosted by Amazon Web Services Open Data). Built from public-domain and open sources including NASA SRTM and NOAA ETOPO1 (https://registry.opendata.aws/terrain-tiles/). Used for the relief, the shading baked into the land colour, and the 3D height of the map.
+2. Land colour: Natural Earth II with shaded relief and water, 1:50m, https://naciscdn.org/naturalearth/50m/raster/NE2_50M_SR_W.zip. Public domain (https://www.naturalearthdata.com/about/terms-of-use/). Cropped, blurred, and graded to moonlight.
+3. Modern borders: Natural Earth 1:10m admin-0 boundary lines (land), https://github.com/nvkelso/natural-earth-vector (geojson/ne_10m_admin_0_boundary_lines_land.geojson). Public domain. Clipped to lon 24 to 55, lat 21 to 42.5 and simplified. Natural Earth draws the West Bank and Gaza as dashed lines with neutral names; the labels follow that.
+4. Coast mask: the Natural Earth 1:10m land and lakes already in this folder (see LICENSE-Natural-Earth.txt).
+Made with Natural Earth. No data is loaded from the network when the page runs.

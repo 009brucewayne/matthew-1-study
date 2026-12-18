@@ -1,0 +1,672 @@
+{
+ "hymn": [
+  {
+   "id": "A",
+   "title": "Veni, Veni Emmanuel",
+   "performer": "VOCES8, arr. Philip Lawson",
+   "file": "audio/hymn/choirA-voces8-veni-emmanuel.m4a",
+   "license": "No licence claimed; recording used for this parish study",
+   "source": "(Don's own file: audio/VOCES8 Veni, Veni Emmanuel (arr. Philip Lawson).mp4)",
+   "credit": "Veni, Veni Emmanuel, arr. Philip Lawson. VOCES8. Recording used for this parish study.",
+   "sungIn": "Latin (verses 1 to 4 with the refrain)",
+   "lines": [
+    {
+     "t": 1.1,
+     "la": "Veni, veni, Emmanuel!",
+     "en": "O come, O come, Emmanuel,"
+    },
+    {
+     "t": 7.4,
+     "la": "Captivum solve Israel,",
+     "en": "and ransom captive Israel,"
+    },
+    {
+     "t": 14.1,
+     "la": "qui gemit in exilio,",
+     "en": "who mourns in lonely exile here,"
+    },
+    {
+     "t": 20.6,
+     "la": "privatus Dei Filio.",
+     "en": "until the Son of God appear."
+    },
+    {
+     "t": 26.2,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 31.5,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 44.2,
+     "la": "Veni, O Jesse virgula,",
+     "en": "O come, thou Branch of Jesse's tree,"
+    },
+    {
+     "t": 50.5,
+     "la": "ex hostis tuos ungula,",
+     "en": "free them from Satan's tyranny"
+    },
+    {
+     "t": 56.4,
+     "la": "de specu tuos tartari",
+     "en": "that trust thy mighty power to save,"
+    },
+    {
+     "t": 62.9,
+     "la": "educ, et antro barathri.",
+     "en": "and give them victory o'er the grave."
+    },
+    {
+     "t": 69.3,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 73.4,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 86.1,
+     "la": "Veni, veni, O Oriens,",
+     "en": "O come, thou Dayspring, come and cheer"
+    },
+    {
+     "t": 92.2,
+     "la": "solare nos adveniens,",
+     "en": "our spirits by thine advent here;"
+    },
+    {
+     "t": 98.3,
+     "la": "noctis depelle nebulas,",
+     "en": "disperse the gloomy clouds of night,"
+    },
+    {
+     "t": 104.5,
+     "la": "dirasque noctis tenebras.",
+     "en": "and death's dark shadows put to flight."
+    },
+    {
+     "t": 109.4,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 117.3,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 128.1,
+     "la": "Veni, Clavis Davidica,",
+     "en": "O come, thou Key of David, come,"
+    },
+    {
+     "t": 135.0,
+     "la": "regna reclude caelica,",
+     "en": "and open wide our heavenly home;"
+    },
+    {
+     "t": 141.7,
+     "la": "fac iter tutum superum,",
+     "en": "make safe the way that leads on high,"
+    },
+    {
+     "t": 148.2,
+     "la": "et claude vias inferum.",
+     "en": "and close the path to misery."
+    },
+    {
+     "t": 152.8,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 161.0,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 172.2,
+     "la": "",
+     "en": "(closing chords; words not clear)"
+    }
+   ],
+   "timing": "measured",
+   "timingNote": "Line starts found from breath gaps and note starts in the sound, cross-checked with Whisper on cut clips. Worst-case error about 0.5 s on the smooth lines inside a verse.",
+   "duration": 203.57,
+   "translation": "J. M. Neale (1851), standard public-domain English for Veni, veni, Emmanuel"
+  },
+  {
+   "id": "B",
+   "title": "Veni Veni Emmanuel (three-part mixed)",
+   "performer": "Michael John Trotta, Veni Veni Emmanuel, CM9546, three-part mixed (Carl Fischer Music); performers not named in the file",
+   "file": "audio/hymn/choirB-trotta-veni-emmanuel.m4a",
+   "license": "No licence claimed; recording used for this parish study",
+   "source": "(Don's own file: audio/Veni Veni Emmanuel (CM9546, Three-Part Mixed) by Michael John Trotta.mp4)",
+   "credit": "Veni Veni Emmanuel (CM9546, three-part mixed), Michael John Trotta. Recording used for this parish study.",
+   "sungIn": "Latin ('veni' repeated; refrain Gaude, gaude, Emmanuel)",
+   "lines": [
+    {
+     "t": 4.3,
+     "la": "",
+     "en": "(the choir sings “veni, veni” again and again, with “Emmanuel” in it; the other words are not clear)"
+    },
+    {
+     "t": 46.5,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 52.0,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 56.0,
+     "la": "",
+     "en": "(the choir goes back to “veni, veni”; the other words are not clear)"
+    },
+    {
+     "t": 84.1,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 90.3,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 94.0,
+     "la": "",
+     "en": "(the choir goes back to “veni, veni”; the other words are not clear)"
+    },
+    {
+     "t": 141.6,
+     "la": "Gaude, gaude, Emmanuel,",
+     "en": "Rejoice! Rejoice! Emmanuel"
+    },
+    {
+     "t": 148.0,
+     "la": "nascetur pro te, Israel.",
+     "en": "shall come to thee, O Israel."
+    },
+    {
+     "t": 150.5,
+     "la": "",
+     "en": "(the choir goes back to “veni, veni”; the other words are not clear)"
+    }
+   ],
+   "timing": "measured for the refrain, dim notes elsewhere",
+   "timingNote": "Only the refrain (3 times) and the opening could be identified; the rest is the choir repeating 'veni', shown as a dim note, no guessed words. 'Gaude, gaude, Emmanuel' was heard on its own; 'nascetur pro te, Israel' is the standard second line and was only partly confirmed.",
+   "duration": 180.26,
+   "translation": "J. M. Neale (1851), standard public-domain English for Veni, veni, Emmanuel"
+  }
+ ],
+ "quickturn": [
+  {
+   "id": "rorate-caeli",
+   "title": "Rorate caeli desuper (Advent)",
+   "performer": "Inritter, Gregorian chant",
+   "file": "audio/chant/rorate-caeli.mp3",
+   "duration": 138.1,
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rorate_Caeli_~_Gregorian_Chant.ogg",
+   "credit": "Rorate Caeli, Gregorian chant. Inritter, CC BY-SA 4.0, via Wikimedia Commons.",
+   "sungIn": "Latin",
+   "lines": [
+    {
+     "t": 0.3,
+     "la": "Rorate caeli desuper,",
+     "en": "Drop down dew, ye heavens, from above,"
+    },
+    {
+     "t": 7.7,
+     "la": "et nubes pluant iustum.",
+     "en": "and let the clouds rain down the Just One."
+    },
+    {
+     "t": 14.4,
+     "la": "Ne irascaris, Domine,",
+     "en": "Be not angry, O Lord,"
+    },
+    {
+     "t": 19.9,
+     "la": "ne ultra memineris iniquitatis:",
+     "en": "and remember our iniquity no more:"
+    },
+    {
+     "t": 26.2,
+     "la": "ecce civitas Sancti facta est deserta:",
+     "en": "behold, the city of the Holy One is become a desert:"
+    },
+    {
+     "t": 31.9,
+     "la": "Sion deserta facta est:",
+     "en": "Sion is made a desert:"
+    },
+    {
+     "t": 37.2,
+     "la": "Ierusalem desolata est:",
+     "en": "Jerusalem is desolate:"
+    },
+    {
+     "t": 43.4,
+     "la": "domus sanctificationis tuae et gloriae tuae,",
+     "en": "the house of thy sanctification and of thy glory,"
+    },
+    {
+     "t": 52.1,
+     "la": "ubi laudaverunt te patres nostri.",
+     "en": "where our fathers praised thee."
+    },
+    {
+     "t": 60,
+     "la": "Rorate caeli desuper,",
+     "en": "Drop down dew, ye heavens, from above,"
+    },
+    {
+     "t": 67.8,
+     "la": "et nubes pluant iustum.",
+     "en": "and let the clouds rain down the Just One."
+    },
+    {
+     "t": 73.9,
+     "la": "Consolamini, consolamini, popule meus:",
+     "en": "Be comforted, be comforted, my people:"
+    },
+    {
+     "t": 83.7,
+     "la": "cito veniet salus tua:",
+     "en": "thy salvation shall quickly come:"
+    },
+    {
+     "t": 89.1,
+     "la": "quare maerore consumeris,",
+     "en": "why art thou wasted with sorrow,"
+    },
+    {
+     "t": 94.9,
+     "la": "quia innovavit te dolor?",
+     "en": "that grief hath taken hold of thee anew?"
+    },
+    {
+     "t": 100.3,
+     "la": "Salvabo te, noli timere,",
+     "en": "I will save thee, fear not,"
+    },
+    {
+     "t": 108.6,
+     "la": "ego enim sum Dominus Deus tuus,",
+     "en": "for I am the Lord thy God,"
+    },
+    {
+     "t": 115.6,
+     "la": "Sanctus Israel, Redemptor tuus.",
+     "en": "the Holy One of Israel, thy Redeemer."
+    },
+    {
+     "t": 124,
+     "la": "Rorate caeli desuper,",
+     "en": "Drop down dew, ye heavens, from above,"
+    },
+    {
+     "t": 132,
+     "la": "et nubes pluant iustum.",
+     "en": "and let the clouds rain down the Just One."
+    }
+   ],
+   "timing": "existing (copied from index.html QUICKTURN_SONGS)",
+   "translation": "as already in index.html"
+  },
+  {
+   "id": "alma",
+   "title": "Alma Redemptoris Mater (Advent Marian antiphon, polyphony)",
+   "performer": "Zefiro (Aires Fernandez, Flor de Canto c.1550 setting)",
+   "file": "audio/quickturn/qt1-alma-redemptoris-aires-fernandez.mp3",
+   "license": "CC BY-NC 3.0 (NC fine for non-commercial parish use)",
+   "source": "https://archive.org/details/Zefiro-MarianAntiphons_158",
+   "credit": "Alma Redemptoris Mater (Aires Fernandez). Zefiro, 'Marian Antiphons'. CC BY-NC 3.0, via Internet Archive.",
+   "sungIn": "Latin",
+   "lines": [
+    {
+     "t": 0.5,
+     "la": "Alma Redemptoris Mater, quae pervia caeli porta manes,",
+     "en": "Loving Mother of the Redeemer, who remain the open gate of heaven,"
+    },
+    {
+     "t": 34.3,
+     "la": "et stella maris, succurre cadenti, surgere qui curat populo:",
+     "en": "and star of the sea, help the falling people who strive to rise:"
+    },
+    {
+     "t": 74.0,
+     "la": "tu quae genuisti, natura mirante,",
+     "en": "you who bore, to nature's wonder,"
+    },
+    {
+     "t": 95.9,
+     "la": "tuum sanctum Genitorem,",
+     "en": "your holy Creator,"
+    },
+    {
+     "t": 110.2,
+     "la": "Virgo prius ac posterius,",
+     "en": "Virgin before and after,"
+    },
+    {
+     "t": 125.8,
+     "la": "Gabrielis ab ore sumens illud Ave,",
+     "en": "receiving that 'Ave' from Gabriel's mouth,"
+    },
+    {
+     "t": 152.4,
+     "la": "peccatorum miserere.",
+     "en": "have mercy on sinners."
+    }
+   ],
+   "timing": "estimated",
+   "timingNote": "Only the break at 1:50 (end of first part) is measured; line starts are spread by syllable count. The setting may repeat or reorder words.",
+   "duration": 170.1,
+   "translation": "Traditional English translation of the antiphon (common liturgical wording, public domain); wording from memory, not checked against a printed source"
+  },
+  {
+   "id": "veni-redemptor",
+   "title": "Come, Thou Redeemer of the Earth (Veni, redemptor gentium)",
+   "performer": "St. Paul's Episcopal Church, Indianapolis (sung hymn with organ; verse 1 a few voices, then full singing)",
+   "file": "audio/quickturn/qt5-veni-redemptor-gentium-neale.mp3",
+   "license": "CC0 (public domain dedication)",
+   "source": "https://commons.wikimedia.org/wiki/File:Come,_thou_redeemer_of_the_earth.ogg",
+   "credit": "Come, thou Redeemer of the earth (Ambrose, tr. J. M. Neale; tune Puer nobis nascitur). St. Paul's Episcopal Church, Indianapolis, CC0, via Wikimedia Commons.",
+   "sungIn": "English",
+   "lines": [
+    {
+     "t": 0.0,
+     "la": "",
+     "en": "Come, thou Redeemer of the earth,"
+    },
+    {
+     "t": 6.3,
+     "la": "",
+     "en": "And manifest thy virgin-birth:"
+    },
+    {
+     "t": 13.7,
+     "la": "",
+     "en": "Let every age adoring fall,"
+    },
+    {
+     "t": 19.9,
+     "la": "",
+     "en": "Such birth befits the God of all."
+    },
+    {
+     "t": 29.4,
+     "la": "",
+     "en": "Begotten of no human will,"
+    },
+    {
+     "t": 35.8,
+     "la": "",
+     "en": "But of the Spirit, thou art still"
+    },
+    {
+     "t": 43.2,
+     "la": "",
+     "en": "The Word of God, in flesh arrayed,"
+    },
+    {
+     "t": 49.4,
+     "la": "",
+     "en": "The Saviour, now to man displayed."
+    },
+    {
+     "t": 60.4,
+     "la": "",
+     "en": "From God the Father he proceeds,"
+    },
+    {
+     "t": 66.8,
+     "la": "",
+     "en": "To God the Father back he speeds,"
+    },
+    {
+     "t": 74.2,
+     "la": "",
+     "en": "Runs out his course to death and hell,"
+    },
+    {
+     "t": 80.4,
+     "la": "",
+     "en": "Returns on God's high throne to dwell."
+    },
+    {
+     "t": 89.9,
+     "la": "",
+     "en": "O equal to thy Father, thou!"
+    },
+    {
+     "t": 94.6,
+     "la": "",
+     "en": "Gird on thy fleshly mantle now,"
+    },
+    {
+     "t": 101.3,
+     "la": "",
+     "en": "The weakness of our mortal state"
+    },
+    {
+     "t": 108.4,
+     "la": "",
+     "en": "With deathless might invigorate."
+    },
+    {
+     "t": 115.7,
+     "la": "",
+     "en": "Thy cradle here shall glitter bright,"
+    },
+    {
+     "t": 123.8,
+     "la": "",
+     "en": "And darkness glow with new-born light,"
+    },
+    {
+     "t": 131.1,
+     "la": "",
+     "en": "No more shall night extinguish day,"
+    },
+    {
+     "t": 137.6,
+     "la": "",
+     "en": "Where love's bright beams their power display."
+    },
+    {
+     "t": 147.4,
+     "la": "",
+     "en": "All praise eternal Son to thee"
+    },
+    {
+     "t": 154.6,
+     "la": "",
+     "en": "Whose advent sets thy people free"
+    },
+    {
+     "t": 160.9,
+     "la": "",
+     "en": "Whom with the Father we adore"
+    },
+    {
+     "t": 167.4,
+     "la": "",
+     "en": "And Holy Ghost, for evermore. Amen."
+    }
+   ],
+   "timing": "estimated",
+   "timingNote": "Verse starts (0, 29.5, 60.5, 90, 116, 147.5 s) measured from gaps in the spectrogram and confirmed by Whisper on verses 1, 4, 5, 6; verse 2 and 3 start measured from gaps but words not heard by Whisper. Line starts inside verses estimated.",
+   "translation": "J. M. Neale (1851), as printed on the Commons page",
+   "duration": 179.8
+  }
+ ],
+ "unusedQuickturn": [
+  {
+   "id": "qt2",
+   "title": "Alma Redemptoris Mater (first section; Ockeghem)",
+   "performer": "Zefiro (Johannes Ockeghem setting)",
+   "file": "audio/quickturn/qt2-alma-redemptoris-ockeghem.mp3",
+   "license": "CC BY-NC 3.0 (NC fine for non-commercial parish use)",
+   "source": "https://archive.org/details/Zefiro-MarianAntiphons_158",
+   "credit": "Alma Redemptoris Mater (Ockeghem), first section. Zefiro, 'Marian Antiphons'. CC BY-NC 3.0, via Internet Archive. Trimmed at the section break.",
+   "sungIn": "Latin",
+   "lines": [
+    {
+     "t": 0.8,
+     "la": "Alma Redemptoris Mater, quae pervia caeli porta manes,",
+     "en": "Loving Mother of the Redeemer, who remain the open gate of heaven,"
+    },
+    {
+     "t": 68.3,
+     "la": "et stella maris, succurre cadenti,",
+     "en": "and star of the sea, help the falling people"
+    },
+    {
+     "t": 112.0,
+     "la": "surgere qui curat populo:",
+     "en": "who strive to rise:"
+    }
+   ],
+   "timing": "estimated",
+   "timingNote": "Cut at the silence before the second section (original 2:31). Which words fall in this section is assumed (first half of the text); line starts spread by syllable count.",
+   "duration": 147.8
+  },
+  {
+   "id": "qt3",
+   "title": "Salve Regina (solemn tone chant; Marian antiphon, not Advent-only)",
+   "performer": "Zefiro",
+   "file": "audio/quickturn/qt3-salve-regina-chant.mp3",
+   "license": "CC BY-NC 3.0 (NC fine for non-commercial parish use)",
+   "source": "https://archive.org/details/Zefiro-MarianAntiphons_158",
+   "credit": "Salve Regina (Solemn Tone). Zefiro, 'Marian Antiphons'. CC BY-NC 3.0, via Internet Archive.",
+   "sungIn": "Latin",
+   "lines": [
+    {
+     "t": 0.5,
+     "la": "Salve, Regina, mater misericordiae,",
+     "en": "Hail, holy Queen, mother of mercy,"
+    },
+    {
+     "t": 16.7,
+     "la": "vita, dulcedo, et spes nostra,",
+     "en": "our life, our sweetness, and our hope,"
+    },
+    {
+     "t": 26.8,
+     "la": "salve.",
+     "en": "hail."
+    },
+    {
+     "t": 33.8,
+     "la": "Ad te clamamus, exsules filii Hevae.",
+     "en": "To you we cry, poor banished children of Eve."
+    },
+    {
+     "t": 48.3,
+     "la": "Ad te suspiramus,",
+     "en": "To you we send up our sighs,"
+    },
+    {
+     "t": 54.1,
+     "la": "gementes et flentes",
+     "en": "mourning and weeping"
+    },
+    {
+     "t": 60.3,
+     "la": "in hac lacrimarum valle.",
+     "en": "in this valley of tears."
+    },
+    {
+     "t": 69.6,
+     "la": "Eia ergo, advocata nostra,",
+     "en": "Turn then, most gracious advocate,"
+    },
+    {
+     "t": 80.2,
+     "la": "illos tuos misericordes oculos",
+     "en": "your eyes of mercy"
+    },
+    {
+     "t": 91.2,
+     "la": "ad nos converte.",
+     "en": "toward us."
+    },
+    {
+     "t": 98.4,
+     "la": "Et Jesum, benedictum fructum ventris tui,",
+     "en": "and Jesus, the blessed fruit of your womb,"
+    },
+    {
+     "t": 113.3,
+     "la": "nobis post hoc exsilium ostende.",
+     "en": "show to us after this exile."
+    },
+    {
+     "t": 127.3,
+     "la": "O clemens,",
+     "en": "O clement,"
+    },
+    {
+     "t": 136.4,
+     "la": "O pia,",
+     "en": "O loving,"
+    },
+    {
+     "t": 146.9,
+     "la": "O dulcis Virgo Maria.",
+     "en": "O sweet Virgin Mary."
+    }
+   ],
+   "timing": "measured",
+   "timingNote": "Phrase starts taken from ffmpeg silence gaps and cross-checked with Whisper (it read the Latin well).",
+   "duration": 168.45
+  },
+  {
+   "id": "qt4",
+   "title": "Ave Regina caelorum (first half; Alonso Lobo)",
+   "performer": "Zefiro (Alonso Lobo setting)",
+   "file": "audio/quickturn/qt4-ave-regina-caelorum-lobo.mp3",
+   "license": "CC BY-NC 3.0 (NC fine for non-commercial parish use)",
+   "source": "https://archive.org/details/Zefiro-MarianAntiphons_158",
+   "credit": "Ave Regina caelorum (Lobo), trimmed. Zefiro, 'Marian Antiphons'. CC BY-NC 3.0, via Internet Archive.",
+   "sungIn": "Latin",
+   "lines": [
+    {
+     "t": 2.4,
+     "la": "Ave Regina caelorum,",
+     "en": "Hail, Queen of heaven,"
+    },
+    {
+     "t": 33.2,
+     "la": "Ave Domina angelorum,",
+     "en": "hail, Lady of the angels,"
+    },
+    {
+     "t": 67.8,
+     "la": "Salve radix, salve porta,",
+     "en": "hail, root, hail, gate,"
+    },
+    {
+     "t": 98.6,
+     "la": "ex qua mundo lux est orta;",
+     "en": "from whom the light has risen on the world;"
+    }
+   ],
+   "timing": "estimated",
+   "timingNote": "Cut at the quietest point near 2:11 (original 2:11). Whisper confirmed the opening words only; the rest is spread by syllable count.",
+   "duration": 130.0
+  }
+ ]
+}

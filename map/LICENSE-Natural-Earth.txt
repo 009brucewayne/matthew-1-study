@@ -1,0 +1,5 @@
+Map data: Natural Earth (naturalearthdata.com), 1:10m physical vectors: land, coastline, lakes, rivers and lake centerlines.
+Source files: https://github.com/nvkelso/natural-earth-vector (downloaded 2026-12-14).
+License: public domain. Natural Earth says: "All versions of Natural Earth raster + vector map data found on this website are in the public domain. You may use the maps in any manner, including modifying the content and design, electronic dissemination, and offset printing." (https://www.naturalearthdata.com/about/terms-of-use/)
+These copies are clipped to longitude 26 to 52.5, latitude 23 to 40.5 and simplified to about 400 metres.
+Made with Natural Earth.
